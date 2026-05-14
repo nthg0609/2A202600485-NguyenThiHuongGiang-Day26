@@ -1,0 +1,10 @@
+{
+  "name": "Finance Agent",
+  "description": "Xử lý các câu hỏi liên quan đến tài chính, số liệu kinh doanh, chứng khoán.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": { "type": "string" }
+    }
+  }
+}
